@@ -136,6 +136,6 @@ Podili, B., Neelamraju, P. M., Basu, J., & Raghukanth, S. T. G., (2026) "*A deep
 ---
 ---
 
-#### Repository
+#### Alternative Repository
 
 https://github.com/PavanMohanN/EEW_system_Variational
